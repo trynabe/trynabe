@@ -1,10 +1,10 @@
 <p align="center">
   <a href="https://trynabe.github.io/trynabe/sky-island.html#banner" title="Open full-size Sky Island banner">
     <picture>
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/terminal/hero-mobile-still.svg">
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal/hero-still.svg">
-      <source media="(max-width: 600px)" srcset="assets/terminal/hero-mobile.svg">
-      <img src="assets/terminal/hero.svg" width="100%" alt="TRYNABE MORE THAN I AM. Saran Jompachoke. itstrynabe@gmail.com. ICT-Mahidol University. Open the full-size Sky Island banner.">
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/b992943459dfd98bb53fccbb5c8dff3c1e697d02/assets/terminal/hero-mobile-still.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/b992943459dfd98bb53fccbb5c8dff3c1e697d02/assets/terminal/hero-still.svg">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/b992943459dfd98bb53fccbb5c8dff3c1e697d02/assets/terminal/hero-mobile.svg">
+      <img src="https://raw.githubusercontent.com/trynabe/trynabe/b992943459dfd98bb53fccbb5c8dff3c1e697d02/assets/terminal/hero.svg" width="100%" alt="TRYNABE MORE THAN I AM. Saran Jompachoke. itstrynabe@gmail.com. ICT-Mahidol University. Open the full-size Sky Island banner.">
     </picture>
   </a>
 </p>
