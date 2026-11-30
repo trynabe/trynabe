@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="627" viewBox="0 0 1200 418" font-family="Consolas, SFMono-Regular, Menlo, monospace" role="img">
-<title>Trynabe — Sky Island</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="627" viewBox="0 0 1200 418" font-family="Consolas, SFMono-Regular, Menlo, monospace" role="img" aria-labelledby="banner-title banner-description">
+<title id="banner-title">TRYNABE MORE THAN I AM.</title>
+<desc id="banner-description">SARAN JPC. DIGITAL SCIENCE &amp; TECHNOLOGY · MAHIDOL UNIVERSITY.</desc>
 <defs>
 <clipPath id="frame"><rect x="1" y="1" width="1198" height="416" rx="14"/></clipPath>
 <linearGradient id="word" x2="0" y2="1"><stop stop-color="#f3ffd9"/><stop offset="1" stop-color="#a8f081"/></linearGradient>
@@ -20,7 +21,6 @@
   100% { transform:scale(1); opacity:1; }
 }
 @keyframes type-command { from { transform:scaleX(0); } to { transform:scaleX(1); } }
-@keyframes cursor { 50% { opacity:.14; } }
 @keyframes firefly {
   0%,100% { transform:translate(0,3px); opacity:.18; }
   50% { transform:translate(2px,-9px); opacity:.92; }
@@ -34,12 +34,11 @@
 .scene-arrival { transform-box:fill-box; transform-origin:center; animation:scene-arrival 2.1s cubic-bezier(.2,.62,.27,1) both; }
 .title-arrival { transform-box:fill-box; transform-origin:left center; animation:title-arrival 1.32s .36s cubic-bezier(.2,.65,.24,1) both; }
 .command-reveal { transform-box:fill-box; transform-origin:left center; animation:type-command .46s steps(8,end) both; }
-.cursor { animation:cursor 1.3s steps(1,end) 4; }
 .firefly { animation:firefly var(--period) var(--phase) ease-in-out infinite; }
 .water-drop { animation:water-drop 2.3s var(--phase) linear infinite; }
 .lantern { animation:lantern 4.7s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .scene-arrival,.title-arrival,.command-reveal,.cursor { animation:none; }
+  .scene-arrival,.title-arrival,.command-reveal { animation:none; }
   .firefly,.water-drop,.lantern { display:none; }
 }
 
@@ -47,8 +46,7 @@
   0%,100% {transform:translateY(0)}
   50% {transform:translateY(-7px)}
 }
-@keyframes boot-reveal {from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes boot-cursor {from{transform:translateX(-192px)}to{transform:translateX(0)}}
+@keyframes profile-reveal {from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes smoke-rise {
   0% {transform:translate(0,1px) scale(.72);opacity:0}
   24% {opacity:.55}
@@ -57,13 +55,12 @@
 @keyframes studio-pulse {0%,23%,35%,100%{opacity:0}28%{opacity:.85}}
 @keyframes studio-signal {0%,27.8%,36.8%,100%{opacity:0}28.4%,35.9%{opacity:1}}
 .scene-float {animation:scene-float 5s 2.1s ease-in-out infinite}
-.boot-reveal {transform-box:fill-box;transform-origin:left;animation:boot-reveal 1.50s .66s steps(15,end) both}
-.boot-cursor {animation:boot-cursor 1.50s .66s steps(15,end) both}
+.profile-reveal {transform-box:fill-box;transform-origin:left;animation:profile-reveal 1.65s .66s steps(49,end) both}
 .studio-smoke {opacity:0;transform-box:fill-box;transform-origin:center;animation:smoke-rise 3.8s var(--puff) steps(14,end) infinite}
 .studio-pulse {opacity:0;animation:studio-pulse 10s ease-in-out infinite}
 .studio-signal {opacity:0;animation:studio-signal 10s linear infinite}
 @media(prefers-reduced-motion:reduce) {
-  .scene-float,.boot-reveal,.boot-cursor {animation:none}
+  .scene-float,.profile-reveal {animation:none}
   .studio-smoke,.studio-pulse,.studio-signal {display:none}
 }
 </style>
@@ -94,8 +91,10 @@
 <text x="1153" y="35" font-size="18" fill="#a9cfcc" text-anchor="end" letter-spacing="2">FULL SIZE ↗</text>
 <defs><clipPath id="type-command"><rect class="command-reveal" x="47" y="91" width="124" height="32"/></clipPath></defs>
 <g clip-path="url(#type-command)"><text x="47" y="116" font-size="24" fill="#87f0cc" >$ whoami</text></g>
-<g class="title-arrival"><g transform="translate(47 146)" shape-rendering="crispEdges"><path d="M0 0h9v9h-9ZM9 0h9v9h-9ZM18 0h9v9h-9ZM27 0h9v9h-9ZM36 0h9v9h-9ZM18 9h9v9h-9ZM18 18h9v9h-9ZM18 27h9v9h-9ZM18 36h9v9h-9ZM18 45h9v9h-9ZM18 54h9v9h-9ZM54 0h9v9h-9ZM63 0h9v9h-9ZM72 0h9v9h-9ZM81 0h9v9h-9ZM54 9h9v9h-9ZM90 9h9v9h-9ZM54 18h9v9h-9ZM90 18h9v9h-9ZM54 27h9v9h-9ZM63 27h9v9h-9ZM72 27h9v9h-9ZM81 27h9v9h-9ZM54 36h9v9h-9ZM72 36h9v9h-9ZM54 45h9v9h-9ZM81 45h9v9h-9ZM54 54h9v9h-9ZM90 54h9v9h-9ZM108 0h9v9h-9ZM144 0h9v9h-9ZM108 9h9v9h-9ZM144 9h9v9h-9ZM117 18h9v9h-9ZM135 18h9v9h-9ZM126 27h9v9h-9ZM126 36h9v9h-9ZM126 45h9v9h-9ZM126 54h9v9h-9ZM162 0h9v9h-9ZM198 0h9v9h-9ZM162 9h9v9h-9ZM171 9h9v9h-9ZM198 9h9v9h-9ZM162 18h9v9h-9ZM171 18h9v9h-9ZM198 18h9v9h-9ZM162 27h9v9h-9ZM180 27h9v9h-9ZM198 27h9v9h-9ZM162 36h9v9h-9ZM189 36h9v9h-9ZM198 36h9v9h-9ZM162 45h9v9h-9ZM189 45h9v9h-9ZM198 45h9v9h-9ZM162 54h9v9h-9ZM198 54h9v9h-9ZM225 0h9v9h-9ZM234 0h9v9h-9ZM243 0h9v9h-9ZM216 9h9v9h-9ZM252 9h9v9h-9ZM216 18h9v9h-9ZM252 18h9v9h-9ZM216 27h9v9h-9ZM225 27h9v9h-9ZM234 27h9v9h-9ZM243 27h9v9h-9ZM252 27h9v9h-9ZM216 36h9v9h-9ZM252 36h9v9h-9ZM216 45h9v9h-9ZM252 45h9v9h-9ZM216 54h9v9h-9ZM252 54h9v9h-9ZM270 0h9v9h-9ZM279 0h9v9h-9ZM288 0h9v9h-9ZM297 0h9v9h-9ZM270 9h9v9h-9ZM306 9h9v9h-9ZM270 18h9v9h-9ZM306 18h9v9h-9ZM270 27h9v9h-9ZM279 27h9v9h-9ZM288 27h9v9h-9ZM297 27h9v9h-9ZM270 36h9v9h-9ZM306 36h9v9h-9ZM270 45h9v9h-9ZM306 45h9v9h-9ZM270 54h9v9h-9ZM279 54h9v9h-9ZM288 54h9v9h-9ZM297 54h9v9h-9ZM324 0h9v9h-9ZM333 0h9v9h-9ZM342 0h9v9h-9ZM351 0h9v9h-9ZM360 0h9v9h-9ZM324 9h9v9h-9ZM324 18h9v9h-9ZM324 27h9v9h-9ZM333 27h9v9h-9ZM342 27h9v9h-9ZM351 27h9v9h-9ZM324 36h9v9h-9ZM324 45h9v9h-9ZM324 54h9v9h-9ZM333 54h9v9h-9ZM342 54h9v9h-9ZM351 54h9v9h-9ZM360 54h9v9h-9Z" transform="translate(5 6)" fill="#326747"/><path d="M0 0h9v9h-9ZM9 0h9v9h-9ZM18 0h9v9h-9ZM27 0h9v9h-9ZM36 0h9v9h-9ZM18 9h9v9h-9ZM18 18h9v9h-9ZM18 27h9v9h-9ZM18 36h9v9h-9ZM18 45h9v9h-9ZM18 54h9v9h-9ZM54 0h9v9h-9ZM63 0h9v9h-9ZM72 0h9v9h-9ZM81 0h9v9h-9ZM54 9h9v9h-9ZM90 9h9v9h-9ZM54 18h9v9h-9ZM90 18h9v9h-9ZM54 27h9v9h-9ZM63 27h9v9h-9ZM72 27h9v9h-9ZM81 27h9v9h-9ZM54 36h9v9h-9ZM72 36h9v9h-9ZM54 45h9v9h-9ZM81 45h9v9h-9ZM54 54h9v9h-9ZM90 54h9v9h-9ZM108 0h9v9h-9ZM144 0h9v9h-9ZM108 9h9v9h-9ZM144 9h9v9h-9ZM117 18h9v9h-9ZM135 18h9v9h-9ZM126 27h9v9h-9ZM126 36h9v9h-9ZM126 45h9v9h-9ZM126 54h9v9h-9ZM162 0h9v9h-9ZM198 0h9v9h-9ZM162 9h9v9h-9ZM171 9h9v9h-9ZM198 9h9v9h-9ZM162 18h9v9h-9ZM171 18h9v9h-9ZM198 18h9v9h-9ZM162 27h9v9h-9ZM180 27h9v9h-9ZM198 27h9v9h-9ZM162 36h9v9h-9ZM189 36h9v9h-9ZM198 36h9v9h-9ZM162 45h9v9h-9ZM189 45h9v9h-9ZM198 45h9v9h-9ZM162 54h9v9h-9ZM198 54h9v9h-9ZM225 0h9v9h-9ZM234 0h9v9h-9ZM243 0h9v9h-9ZM216 9h9v9h-9ZM252 9h9v9h-9ZM216 18h9v9h-9ZM252 18h9v9h-9ZM216 27h9v9h-9ZM225 27h9v9h-9ZM234 27h9v9h-9ZM243 27h9v9h-9ZM252 27h9v9h-9ZM216 36h9v9h-9ZM252 36h9v9h-9ZM216 45h9v9h-9ZM252 45h9v9h-9ZM216 54h9v9h-9ZM252 54h9v9h-9ZM270 0h9v9h-9ZM279 0h9v9h-9ZM288 0h9v9h-9ZM297 0h9v9h-9ZM270 9h9v9h-9ZM306 9h9v9h-9ZM270 18h9v9h-9ZM306 18h9v9h-9ZM270 27h9v9h-9ZM279 27h9v9h-9ZM288 27h9v9h-9ZM297 27h9v9h-9ZM270 36h9v9h-9ZM306 36h9v9h-9ZM270 45h9v9h-9ZM306 45h9v9h-9ZM270 54h9v9h-9ZM279 54h9v9h-9ZM288 54h9v9h-9ZM297 54h9v9h-9ZM324 0h9v9h-9ZM333 0h9v9h-9ZM342 0h9v9h-9ZM351 0h9v9h-9ZM360 0h9v9h-9ZM324 9h9v9h-9ZM324 18h9v9h-9ZM324 27h9v9h-9ZM333 27h9v9h-9ZM342 27h9v9h-9ZM351 27h9v9h-9ZM324 36h9v9h-9ZM324 45h9v9h-9ZM324 54h9v9h-9ZM333 54h9v9h-9ZM342 54h9v9h-9ZM351 54h9v9h-9ZM360 54h9v9h-9Z" fill="url(#word)"/></g></g>
-<text x="47" y="245" font-size="26" fill="#a7bcd0" >Web apps · small tools · hardware</text><defs><clipPath id="boot-command"><rect class="boot-reveal" x="47" y="291" width="209" height="32"/></clipPath></defs><g clip-path="url(#boot-command)"><text x="47" y="315" font-size="23" fill="#ffce82" >$ ls ~/projects</text></g><g class="boot-cursor"><rect x="251" y="297" width="13" height="22" fill="#ffce82" class="cursor"/></g>
+<g class="title-arrival"><g transform="translate(47 146) scale(0.7)" shape-rendering="crispEdges"><path d="M0 0h9v9h-9ZM9 0h9v9h-9ZM18 0h9v9h-9ZM27 0h9v9h-9ZM36 0h9v9h-9ZM18 9h9v9h-9ZM18 18h9v9h-9ZM18 27h9v9h-9ZM18 36h9v9h-9ZM18 45h9v9h-9ZM18 54h9v9h-9ZM54 0h9v9h-9ZM63 0h9v9h-9ZM72 0h9v9h-9ZM81 0h9v9h-9ZM54 9h9v9h-9ZM90 9h9v9h-9ZM54 18h9v9h-9ZM90 18h9v9h-9ZM54 27h9v9h-9ZM63 27h9v9h-9ZM72 27h9v9h-9ZM81 27h9v9h-9ZM54 36h9v9h-9ZM72 36h9v9h-9ZM54 45h9v9h-9ZM81 45h9v9h-9ZM54 54h9v9h-9ZM90 54h9v9h-9ZM108 0h9v9h-9ZM144 0h9v9h-9ZM108 9h9v9h-9ZM144 9h9v9h-9ZM117 18h9v9h-9ZM135 18h9v9h-9ZM126 27h9v9h-9ZM126 36h9v9h-9ZM126 45h9v9h-9ZM126 54h9v9h-9ZM162 0h9v9h-9ZM198 0h9v9h-9ZM162 9h9v9h-9ZM171 9h9v9h-9ZM198 9h9v9h-9ZM162 18h9v9h-9ZM171 18h9v9h-9ZM198 18h9v9h-9ZM162 27h9v9h-9ZM180 27h9v9h-9ZM198 27h9v9h-9ZM162 36h9v9h-9ZM189 36h9v9h-9ZM198 36h9v9h-9ZM162 45h9v9h-9ZM189 45h9v9h-9ZM198 45h9v9h-9ZM162 54h9v9h-9ZM198 54h9v9h-9ZM225 0h9v9h-9ZM234 0h9v9h-9ZM243 0h9v9h-9ZM216 9h9v9h-9ZM252 9h9v9h-9ZM216 18h9v9h-9ZM252 18h9v9h-9ZM216 27h9v9h-9ZM225 27h9v9h-9ZM234 27h9v9h-9ZM243 27h9v9h-9ZM252 27h9v9h-9ZM216 36h9v9h-9ZM252 36h9v9h-9ZM216 45h9v9h-9ZM252 45h9v9h-9ZM216 54h9v9h-9ZM252 54h9v9h-9ZM270 0h9v9h-9ZM279 0h9v9h-9ZM288 0h9v9h-9ZM297 0h9v9h-9ZM270 9h9v9h-9ZM306 9h9v9h-9ZM270 18h9v9h-9ZM306 18h9v9h-9ZM270 27h9v9h-9ZM279 27h9v9h-9ZM288 27h9v9h-9ZM297 27h9v9h-9ZM270 36h9v9h-9ZM306 36h9v9h-9ZM270 45h9v9h-9ZM306 45h9v9h-9ZM270 54h9v9h-9ZM279 54h9v9h-9ZM288 54h9v9h-9ZM297 54h9v9h-9ZM324 0h9v9h-9ZM333 0h9v9h-9ZM342 0h9v9h-9ZM351 0h9v9h-9ZM360 0h9v9h-9ZM324 9h9v9h-9ZM324 18h9v9h-9ZM324 27h9v9h-9ZM333 27h9v9h-9ZM342 27h9v9h-9ZM351 27h9v9h-9ZM324 36h9v9h-9ZM324 45h9v9h-9ZM324 54h9v9h-9ZM333 54h9v9h-9ZM342 54h9v9h-9ZM351 54h9v9h-9ZM360 54h9v9h-9Z" transform="translate(5 6)" fill="#326747"/><path d="M0 0h9v9h-9ZM9 0h9v9h-9ZM18 0h9v9h-9ZM27 0h9v9h-9ZM36 0h9v9h-9ZM18 9h9v9h-9ZM18 18h9v9h-9ZM18 27h9v9h-9ZM18 36h9v9h-9ZM18 45h9v9h-9ZM18 54h9v9h-9ZM54 0h9v9h-9ZM63 0h9v9h-9ZM72 0h9v9h-9ZM81 0h9v9h-9ZM54 9h9v9h-9ZM90 9h9v9h-9ZM54 18h9v9h-9ZM90 18h9v9h-9ZM54 27h9v9h-9ZM63 27h9v9h-9ZM72 27h9v9h-9ZM81 27h9v9h-9ZM54 36h9v9h-9ZM72 36h9v9h-9ZM54 45h9v9h-9ZM81 45h9v9h-9ZM54 54h9v9h-9ZM90 54h9v9h-9ZM108 0h9v9h-9ZM144 0h9v9h-9ZM108 9h9v9h-9ZM144 9h9v9h-9ZM117 18h9v9h-9ZM135 18h9v9h-9ZM126 27h9v9h-9ZM126 36h9v9h-9ZM126 45h9v9h-9ZM126 54h9v9h-9ZM162 0h9v9h-9ZM198 0h9v9h-9ZM162 9h9v9h-9ZM171 9h9v9h-9ZM198 9h9v9h-9ZM162 18h9v9h-9ZM171 18h9v9h-9ZM198 18h9v9h-9ZM162 27h9v9h-9ZM180 27h9v9h-9ZM198 27h9v9h-9ZM162 36h9v9h-9ZM189 36h9v9h-9ZM198 36h9v9h-9ZM162 45h9v9h-9ZM189 45h9v9h-9ZM198 45h9v9h-9ZM162 54h9v9h-9ZM198 54h9v9h-9ZM225 0h9v9h-9ZM234 0h9v9h-9ZM243 0h9v9h-9ZM216 9h9v9h-9ZM252 9h9v9h-9ZM216 18h9v9h-9ZM252 18h9v9h-9ZM216 27h9v9h-9ZM225 27h9v9h-9ZM234 27h9v9h-9ZM243 27h9v9h-9ZM252 27h9v9h-9ZM216 36h9v9h-9ZM252 36h9v9h-9ZM216 45h9v9h-9ZM252 45h9v9h-9ZM216 54h9v9h-9ZM252 54h9v9h-9ZM270 0h9v9h-9ZM279 0h9v9h-9ZM288 0h9v9h-9ZM297 0h9v9h-9ZM270 9h9v9h-9ZM306 9h9v9h-9ZM270 18h9v9h-9ZM306 18h9v9h-9ZM270 27h9v9h-9ZM279 27h9v9h-9ZM288 27h9v9h-9ZM297 27h9v9h-9ZM270 36h9v9h-9ZM306 36h9v9h-9ZM270 45h9v9h-9ZM306 45h9v9h-9ZM270 54h9v9h-9ZM279 54h9v9h-9ZM288 54h9v9h-9ZM297 54h9v9h-9ZM324 0h9v9h-9ZM333 0h9v9h-9ZM342 0h9v9h-9ZM351 0h9v9h-9ZM360 0h9v9h-9ZM324 9h9v9h-9ZM324 18h9v9h-9ZM324 27h9v9h-9ZM333 27h9v9h-9ZM342 27h9v9h-9ZM351 27h9v9h-9ZM324 36h9v9h-9ZM324 45h9v9h-9ZM324 54h9v9h-9ZM333 54h9v9h-9ZM342 54h9v9h-9ZM351 54h9v9h-9ZM360 54h9v9h-9Z" fill="url(#word)"/></g><text x="326" y="178" font-size="25" font-weight="700" fill="#dcffc3">MORE THAN I AM.</text></g>
+<text x="47" y="235" font-size="30" font-weight="700" fill="#a7bcd0">SARAN JPC</text>
+<defs><clipPath id="profile-line"><rect class="profile-reveal" x="46" y="258" width="526" height="32"/></clipPath></defs>
+<g clip-path="url(#profile-line)"><text x="47" y="283" font-size="22" textLength="523" lengthAdjust="spacingAndGlyphs" fill="#ffce82">DIGITAL SCIENCE &amp; TECHNOLOGY · MAHIDOL UNIVERSITY</text></g>
 </g>
 <rect x="1" y="1" width="1198" height="416" fill="none" rx="14" stroke="#284453" stroke-width="2"/>
 <path d="M1157 403h28v-17" fill="none" stroke="#87f0cc" stroke-width="2" opacity=".8"/>
