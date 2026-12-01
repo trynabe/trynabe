@@ -24,8 +24,8 @@
   <picture>
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/3671930fa0062b8950d4faa691adc3bf85de681e/assets/terminal/tech-stack-mobile.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/3671930fa0062b8950d4faa691adc3bf85de681e/assets/terminal/tech-stack.svg">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/0bec008958859faa91ac9c68ed95924944af9c8c/assets/terminal/tech-stack-mobile-motion.svg">
-    <img src="https://raw.githubusercontent.com/trynabe/trynabe/0bec008958859faa91ac9c68ed95924944af9c8c/assets/terminal/tech-stack-motion.svg" width="850" alt="Tech stack: JavaScript, React, HTML, CSS, Node.js, Vite, Git, Arduino, Python, Java, SQL, Supabase.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/30fc7da4491de5cac6c62818c041daeaac14a055/assets/terminal/tech-stack-mobile-motion.svg">
+    <img src="https://raw.githubusercontent.com/trynabe/trynabe/30fc7da4491de5cac6c62818c041daeaac14a055/assets/terminal/tech-stack-motion.svg" width="850" alt="Tech stack: JavaScript, React, HTML, CSS, Node.js, Vite, Git, Arduino, Python, Java, SQL, Supabase.">
   </picture>
 </p>
 
