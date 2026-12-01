@@ -18,6 +18,15 @@
   <a href="https://github.com/trynabe/ex-sheet"><picture><source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/sky-island/ex-sheet-island-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/sky-island/ex-sheet-island.webp"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/sky-island/ex-sheet-island-light-motion.svg"><img src="assets/sky-island/ex-sheet-island-motion.svg" width="186" alt="Ex-Sheet — Exam sheets and A4 PDFs"></picture></a>
 </p>
 
+<h2><code>$ ls ~/stack</code></h2>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/3671930fa0062b8950d4faa691adc3bf85de681e/assets/terminal/tech-stack-mobile.svg">
+    <img src="https://raw.githubusercontent.com/trynabe/trynabe/3671930fa0062b8950d4faa691adc3bf85de681e/assets/terminal/tech-stack.svg" width="850" alt="Tech stack: JavaScript, React, HTML, CSS, Node.js, Vite, Git, Arduino, Python, Java, SQL, Supabase.">
+  </picture>
+</p>
+
 <h2><code>$ tail ./activity</code></h2>
 
 <p align="center">
