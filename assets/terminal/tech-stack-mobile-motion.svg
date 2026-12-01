@@ -14,22 +14,22 @@
   }
   @keyframes stack-highlight {
     0%,24% {opacity:0;stroke-dashoffset:1}
-    26% {opacity:.92;stroke-dashoffset:1}
-    33%,45% {opacity:.92;stroke-dashoffset:0}
+    26% {opacity:.99;stroke-dashoffset:1}
+    33%,45% {opacity:.99;stroke-dashoffset:0}
     53% {opacity:0;stroke-dashoffset:0}
     54%,100% {opacity:0;stroke-dashoffset:1}
   }
   @keyframes stack-spark {
     0%,20%,33%,100% {opacity:0;transform:scale(.45)}
-    23% {opacity:1;transform:scale(1.12)}
-    27% {opacity:.72;transform:scale(.9)}
+    23%,24% {opacity:1;transform:scale(1.12)}
+    27% {opacity:.82;transform:scale(.9)}
   }
   .stack-drift {animation:stack-drift 4.6s -2s ease-in-out infinite}
   .stack-ring,.stack-spark {opacity:0;transform-box:fill-box;transform-origin:center}
   .stack-ring {fill:none;stroke:#ffba9f;stroke-width:1.15;animation:stack-ring 10s ease-out infinite}
-  .stack-highlight {fill:none;stroke:#ffdf79;stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;filter:drop-shadow(0 0 2.5px #ff773f);animation:stack-highlight 10s ease-in-out infinite}
+  .stack-highlight {fill:none;stroke:#ffe493;stroke-width:2.15;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;filter:drop-shadow(0 0 3.1px #ff884a);animation:stack-highlight 10s ease-in-out infinite}
   .stack-highlight-later {animation-delay:.55s}
-  .stack-spark {filter:drop-shadow(0 0 3px #ff833f);animation:stack-spark 10s ease-out infinite}
+  .stack-spark {filter:drop-shadow(0 0 3.6px #ff9b51);animation:stack-spark 10s ease-out infinite}
   @media (prefers-reduced-motion: reduce) {
     .stack-drift {animation:none}
     .stack-ring,.stack-highlight,.stack-spark {display:none;animation:none}
@@ -93,9 +93,9 @@
   <g aria-hidden="true">
     <path class="stack-highlight" pathLength="1" d="M109 104H177"/>
     <path class="stack-highlight stack-highlight-later" pathLength="1" d="M120 314H182"/>
-    <g transform="translate(64 295) scale(0.78)">
+    <g transform="translate(64 295) scale(0.92)">
       <g class="stack-spark" shape-rendering="crispEdges">
-        <path fill="#fff0a4" d="M-1-9h2v4h3v4h5v2H4v4H1v4h-2V5h-3V1h-5v-2h5v-4h3Z"/>
+        <path fill="#fff4bd" d="M-1-9h2v4h3v4h5v2H4v4H1v4h-2V5h-3V1h-5v-2h5v-4h3Z"/>
         <path fill="#ffac69" d="M-12-8h2v2h-2ZM7-10h3v3H7ZM8 7h2v2H8Z"/>
       </g>
     </g>
