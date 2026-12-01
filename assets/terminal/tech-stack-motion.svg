@@ -118,15 +118,19 @@
 </g>
 <g class="stack-wind" aria-hidden="true">
   <g transform="translate(300 23) scale(1)">
-    <g class="stack-wind-gust" style="animation-delay:0s" fill="none" stroke-linecap="round">
-      <path d="M0 18C24 18 38 5 63 5c18 0 26 7 44 5" stroke="#d9f4ec" stroke-width="1.8"/>
-      <path d="M19 26C41 24 58 14 77 17" stroke="#aeeadc" stroke-width="1.25"/>
+    <g class="stack-wind-gust" style="animation-delay:0s" shape-rendering="crispEdges">
+      <path d="M0 18h16v-2h10v-3h10v-3h10V7h11V5h20v2h12v3h14V8h9v3h-9v2H88v-3H77V8H57v2H46v3H36v3H26v3H16v2H0Z" fill="#b2ddd2"/>
+      <path d="M26 13h10v-3h10V7h11V5h15v2H57v2H46v3H36v3H26Z" fill="#ecf8db"/>
+      <path d="M18 26h14v-2h10v-3h11v-2h18v2h9v2h-9v-2H53v3H42v3H32v2H18Z" fill="#a5d3ca" opacity=".8"/>
+      <path d="M-8 20h5v2h-5ZM115 6h5v2h-5ZM84 21h4v2h-4Z" fill="#cceadc" opacity=".6"/>
     </g>
   </g>
   <g transform="translate(590 361) scale(0.86)">
-    <g class="stack-wind-gust" style="animation-delay:0.65s" fill="none" stroke-linecap="round">
-      <path d="M0 18C24 18 38 5 63 5c18 0 26 7 44 5" stroke="#d9f4ec" stroke-width="1.8"/>
-      <path d="M19 26C41 24 58 14 77 17" stroke="#aeeadc" stroke-width="1.25"/>
+    <g class="stack-wind-gust" style="animation-delay:0.65s" shape-rendering="crispEdges">
+      <path d="M0 18h16v-2h10v-3h10v-3h10V7h11V5h20v2h12v3h14V8h9v3h-9v2H88v-3H77V8H57v2H46v3H36v3H26v3H16v2H0Z" fill="#b2ddd2"/>
+      <path d="M26 13h10v-3h10V7h11V5h15v2H57v2H46v3H36v3H26Z" fill="#ecf8db"/>
+      <path d="M18 26h14v-2h10v-3h11v-2h18v2h9v2h-9v-2H53v3H42v3H32v2H18Z" fill="#a5d3ca" opacity=".8"/>
+      <path d="M-8 20h5v2h-5ZM115 6h5v2h-5ZM84 21h4v2h-4Z" fill="#cceadc" opacity=".6"/>
     </g>
   </g>
   <g transform="translate(296 50) scale(1)">
