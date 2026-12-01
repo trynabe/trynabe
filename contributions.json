@@ -1,6 +1,6 @@
 {
   "username": "trynabe",
-  "generatedAt": "2026-12-01T15:13:14.957345+00:00",
+  "generatedAt": "2026-12-01T15:21:03.324386+00:00",
   "isDemo": false,
   "days": [
     {
@@ -776,7 +776,7 @@
     {
       "date": "2026-05-03",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-05-04",
@@ -1471,7 +1471,7 @@
     {
       "date": "2026-09-19",
       "count": 10,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-09-20",
@@ -1616,7 +1616,7 @@
     {
       "date": "2026-10-18",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-19",
@@ -1691,7 +1691,7 @@
     {
       "date": "2026-11-02",
       "count": 10,
-      "level": 3
+      "level": 2
     },
     {
       "date": "2026-11-03",
@@ -1835,12 +1835,12 @@
     },
     {
       "date": "2026-12-01",
-      "count": 19,
+      "count": 21,
       "level": 4
     }
   ],
   "stats": {
-    "total": 256,
+    "total": 258,
     "busiestCount": 25,
     "busiestDate": "2026-10-10",
     "longestStreak": 4,
