@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/coding-desk-hero.webp" title="Open the full-size banner">
+  <a href="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/sky-island-hero-sign.webp" title="Open the full-size banner">
     <picture>
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/coding-desk-hero-mobile.webp">
-      <img src="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/coding-desk-hero.webp" width="100%" alt="TRYNABE. More than I am. Pixel-art coding desk at night.">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/sky-island-hero-sign-mobile.webp">
+      <img src="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/sky-island-hero-sign.webp" width="100%" alt="TRYNABE. More than I am. A moss-covered sign and crystal arch on a floating island.">
     </picture>
   </a>
 </p>
