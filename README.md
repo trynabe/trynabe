@@ -1,3 +1,5 @@
+<h2><code>$ ls ~/about-me</code></h2>
+
 <p align="center">
   <a href="https://raw.githubusercontent.com/trynabe/trynabe/1c927c6bca89fd1c91309fdc3cf1011f03d681e6/assets/terminal/try-island-woodland-motion.svg" title="Open the full-size animation">
     <picture>
