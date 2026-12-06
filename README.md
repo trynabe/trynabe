@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/try-island-profile.webp?v=839f96d1749e" title="Open the full-size banner">
+  <a href="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/try-island-profile.webp?v=763c7b11357a" title="Open the full-size banner">
     <picture>
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/try-island-profile-mobile.webp?v=3e11163b5fdf">
-      <img src="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/try-island-profile.webp?v=839f96d1749e" width="100%" alt="WELCOME TO MY TRY-ISLAND. Saran Jompachoke - ICT Mahidol U. Contact - itstrynabe@gmail.com. A silver-haired character beside a crystal arch on a floating island.">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/try-island-profile-mobile.webp?v=8b20e9914f7b">
+      <img src="https://raw.githubusercontent.com/trynabe/trynabe/main/assets/terminal/try-island-profile.webp?v=763c7b11357a" width="100%" alt="WELCOME TO MY TRY-ISLAND. Saran Jompachoke - ICT Mahidol U. Contact - itstrynabe@gmail.com. A silver-haired character beside a crystal arch on a floating island.">
     </picture>
   </a>
 </p>
