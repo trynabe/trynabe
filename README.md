@@ -1,12 +1,12 @@
 <h2><code>$ ls ~/about-me</code></h2>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/trynabe/trynabe/1c927c6bca89fd1c91309fdc3cf1011f03d681e6/assets/terminal/try-island-woodland-motion.svg" title="Open the full-size animation">
+  <a href="https://raw.githubusercontent.com/trynabe/trynabe/fe1887f35180d0dcd5cd1e6f29850f372a852d3b/assets/terminal/try-island-campfire-motion.svg" title="Open the full-size animation">
     <picture>
-      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/1c927c6bca89fd1c91309fdc3cf1011f03d681e6/assets/terminal/try-island-woodland-mobile-motion.svg#still">
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/1c927c6bca89fd1c91309fdc3cf1011f03d681e6/assets/terminal/try-island-woodland-motion.svg#still">
-      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/1c927c6bca89fd1c91309fdc3cf1011f03d681e6/assets/terminal/try-island-woodland-mobile-motion.svg">
-      <img src="https://raw.githubusercontent.com/trynabe/trynabe/1c927c6bca89fd1c91309fdc3cf1011f03d681e6/assets/terminal/try-island-woodland-motion.svg" width="100%" alt="WELCOME TO MY TRY-ISLAND. Saran Jompachoke - ICT Mahidol U. Contact - itstrynabe@gmail.com. An animated floating island with a perched owl, drifting leaves, and a glowing portal.">
+      <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/fe1887f35180d0dcd5cd1e6f29850f372a852d3b/assets/terminal/try-island-campfire-mobile-motion.svg#still">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/fe1887f35180d0dcd5cd1e6f29850f372a852d3b/assets/terminal/try-island-campfire-motion.svg#still">
+      <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trynabe/trynabe/fe1887f35180d0dcd5cd1e6f29850f372a852d3b/assets/terminal/try-island-campfire-mobile-motion.svg">
+      <img src="https://raw.githubusercontent.com/trynabe/trynabe/fe1887f35180d0dcd5cd1e6f29850f372a852d3b/assets/terminal/try-island-campfire-motion.svg" width="100%" alt="TRY-ISLAND — animated forest campsite with a campfire, owl, and glowing portal.">
     </picture>
   </a>
 </p>
